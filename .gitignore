@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+.vscode/
+.DS_Store
+Thumbs.db
+
+data/raw/
+data/processed/
+data/user_transactions.csv
+
+#generated reports
+reports/
+
+#trained models
+models/
+
+.streamlit/secrets.toml
